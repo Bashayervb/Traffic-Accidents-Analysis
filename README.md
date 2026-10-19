@@ -1,17 +1,22 @@
-# Traffic Accidents Analysis 🚗📊
+# Traffic Analysis — Educational Exercise
 
-This project analyzes traffic accident data in Saudi Arabia using Python in Google Colab. It includes data cleaning, filtering, statistical analysis, and visualizations.
+A Python learning notebook practising data manipulation and visualization with pandas, Matplotlib, Seaborn and Folium.
 
-## 📁 Files
-- `Traffic_Analysis_Project.ipynb`: Jupyter notebook with full code and visualizations.
-- `Traffic Analysis Report.pdf`: Final report summarizing the methodology, results, and insights.
+## Interpretation limits
+The original notebook constructs driver gender and vehicle speed using accident severity, and assigns location using vehicle type. These are not independent observations. Charts using these fields cannot support claims about real drivers, cities, accident causes or risk factors. The original data provenance remains unverified.
 
-## 📊 Tools Used
-- Python (Pandas, Seaborn, Matplotlib)
-- Google Colab
-- Kaggle dataset
+## Actual repository files
+- `Copy_of_Untitled4 (1).ipynb` — original Colab notebook.
+- `Traffic_Analysis.xlsx` — supplied workbook.
+- `Traffic Analysis Report.pdf` — original report; read with the limitations above.
 
-## 🔍 Goals
-- Understand factors affecting accident severity
-- Identify high-risk locations
-- Explore relationships between speed, weather, road type, and driver gender
+The notebook requests `Traffic_Analysis.csv`, which is not included. A clean checkout is therefore not yet reproducible.
+
+## Next revision
+1. Verify and cite the original source and license.
+2. Preserve raw observations and exclude constructed fields from factual analysis.
+3. Make input filenames consistent and replace Colab-only upload steps.
+4. Preserve numeric missing values rather than replacing them with text.
+5. Rerun and verify the notebook before presenting it as a featured analysis.
+
+This README clarifies the current state; it does not claim the notebook or original report has been corrected.
